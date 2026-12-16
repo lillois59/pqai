@@ -22,10 +22,20 @@ DO NOT MODIFY OR REMOVE THIS TEMPLATE (INCLUDING REMOVING COMMENTS) OR YOUR PR W
 <!-- This should be a LINK to the existing domain your website is on, NOT the is-a.dev domain you're applying for. (e.g. https://abc.vercel.app, https://abc.github.io) -->
 
 <!-- WEBSITE_PREVIEW_START -->
+https://securelille-pq.vercel.app
 <!-- WEBSITE_PREVIEW_END -->
 
 # Website Purpose
 <!-- Please tell us the purpose or motive behind your website in between the start/end markers. For example, it is a portfolio website, etc. -->
 
 <!-- WEBSITE_PURPOSE_START -->
+PQAI is a free, non-commercial software development
+and research project focused on post-quantum cryptography.
+
+It provides ML-DSA-65 key generation, digital document
+signing, signature verification and SHA-256 integrity
+checks entirely within the user's browser.
+
+Built with Next.js, TypeScript and noble-post-quantum.
+No external API, no cloud storage and no account required.
 <!-- WEBSITE_PURPOSE_END -->
